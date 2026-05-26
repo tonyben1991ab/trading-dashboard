@@ -403,7 +403,7 @@ function initCharts() {
 // ─── YAHOO FINANCE DATA ───────────────────────────────────
 const TF_MAP = { '1m':'1m', '5m':'5m', '15m':'15m', '1h':'1h', '1d':'1d' };
 const RANGE_MAP = { '1m':'1d', '5m':'5d', '15m':'1mo', '1h':'3mo', '1d':'1y' };
-const PROXY = 'https://query1.finance.yahoo.com/v8/finance/chart/';
+const PROXY = 'https://corsproxy.io/?https://query1.finance.yahoo.com/v8/finance/chart/';
 
 async function loadChart() {
   document.getElementById('chart-loading').style.display = 'flex';
